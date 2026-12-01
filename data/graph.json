@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T07:48:35+09:00",
+ "generatedAt": "2026-12-02T07:48:44+09:00",
  "lastUpdated": "2026-12-02",
  "counts": {
   "items": 415,
@@ -32,7 +32,7 @@
    "name": "AIチップ設計・EDA",
    "short": "チップ設計",
    "color": "#38bdf8",
-   "count": 17
+   "count": 16
   },
   {
    "key": "device",
@@ -46,7 +46,7 @@
    "name": "AIインフラ・DC",
    "short": "AIインフラ",
    "color": "#2dd4bf",
-   "count": 47
+   "count": 48
   },
   {
    "key": "semi",
@@ -9956,7 +9956,7 @@
    },
    "ai": true,
    "slot": "extra",
-   "theme": "chipdesign"
+   "theme": "infra"
   }
  ],
  "links": [
