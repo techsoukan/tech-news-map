@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:54:33+09:00",
+ "generatedAt": "2026-12-08T07:54:50+09:00",
  "lastUpdated": "2026-12-08",
  "counts": {
   "items": 450,
@@ -11,7 +11,7 @@
    "name": "AIエージェント・安全",
    "short": "AI安全",
    "color": "#f87171",
-   "count": 37
+   "count": 38
   },
   {
    "key": "security",
@@ -60,7 +60,7 @@
    "name": "AIモデル・サービス",
    "short": "AIモデル",
    "color": "#818cf8",
-   "count": 63
+   "count": 62
   },
   {
    "key": "other",
@@ -10629,7 +10629,7 @@
     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
    },
    "ai": true,
-   "theme": "model"
+   "theme": "agent"
   },
   {
    "id": "2026-12-08-3",
