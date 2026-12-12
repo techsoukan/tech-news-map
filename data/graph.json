@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-12T09:00:46+09:00",
+ "generatedAt": "2026-12-12T09:05:27+09:00",
  "lastUpdated": "2026-12-12",
  "counts": {
-  "items": 473,
-  "links": 2747
+  "items": 475,
+  "links": 2751
  },
  "themes": [
   {
@@ -60,7 +60,7 @@
    "name": "AIモデル・サービス",
    "short": "AIモデル",
    "color": "#818cf8",
-   "count": 64
+   "count": 66
   },
   {
    "key": "other",
@@ -10767,6 +10767,49 @@
    "theme": "semi"
   },
   {
+   "id": "2026-12-08-8",
+   "date": "2026-12-08",
+   "title": "OpenAI、『なめらかな4次元ポアンカレ予想』は成り立たないと発表——反例となる『異種4次元球面』を示したとし、数学者が検証へ",
+   "summary": "OpenAIは12月4日（米国時間）、未解決だった『なめらかな4次元』版のポアンカレ予想について、成り立たないことを示す反例（異種4次元球面）が存在すると発表し、6本の原稿とLeanによる形式証明を公開した（Natureは5日付で報道）。3次元のポアンカレ予想はペレルマンが解決済みで、4次元のなめらかな版が最後に残っていた。共同通信は8日、『数学者らが証明の妥当性を検証する』と伝えている。MITのサザーランド氏のページ（12月8日更新）は、OpenAIのLean証明と、Anthropicのアルペゲ氏による別のLean証明の2つが、独立した複数の検証器の検査を通ったと報告している。一方、Leanが直接扱うのは反例1個の存在で、原稿にある『無限個の異種球面』などの広い主張や、人間の数学者による中身の確認は残っているとされる。",
+   "entities": [
+    "OpenAI",
+    "Poincaré conjecture",
+    "exotic 4-sphere",
+    "Lean",
+    "Andrew Sutherland",
+    "Levent Alpöge"
+   ],
+   "themes": [
+    "AI-math",
+    "research",
+    "formal-proof"
+   ],
+   "source": {
+    "label": "共同通信（中日新聞）の記事",
+    "url": "https://www.chunichi.co.jp/article/1350602"
+   },
+   "ai": true,
+   "slot": "extra",
+   "addenda": [
+    {
+     "date": "2026-12-08",
+     "title": "他の出典と検証の状況",
+     "body": "Natureの記事（12月5日付）は、OpenAIが12月4日に予想が偽であることを証明したと発表したと伝え、発表時点では独立した検証はまだだと書いています。\nMITのサザーランド氏の検証ページは、OpenAIのLean証明（12月4日）と、Anthropicのアルペゲ氏が作ったとされるLean証明（プリンストン大のマノレスク氏が12月7日に公開）の2つについて、ビルド、公理の確認、複数の検証器による再検査がすべて通ったと報告しています。",
+     "sources": [
+      {
+       "label": "Natureの記事",
+       "url": "https://www.nature.com/articles/d41586-026-03994-0"
+      },
+      {
+       "label": "MIT サザーランド氏の検証ページ",
+       "url": "https://math.mit.edu/~drew/exotic4sphere/"
+      }
+     ]
+    }
+   ],
+   "theme": "model"
+  },
+  {
    "id": "2026-12-09-1",
    "date": "2026-12-09",
    "title": "【続報】Anthropic、Claudeで『広く使われている暗号を破る方法』の研究を禁止——耐量子暗号も対象、認証済みのセキュリティ研究者も例外なし",
@@ -10903,6 +10946,54 @@
    "ai": false,
    "slot": "extra",
    "theme": "semi"
+  },
+  {
+   "id": "2026-12-09-7",
+   "date": "2026-12-09",
+   "title": "Anthropicの数学者アルペゲ氏、Claudeを使い『ABC予想』などを証明したと主張——公開したのはLeanで書いた命題だけで、証明は未公開",
+   "summary": "リーマン予想の証明を発表したAnthropicの数学者レヴェント・アルペゲ氏は12月8日（日本時間）、名前を伏せた共同研究者とともにClaudeを大いに使い、整数論の難問『ABC予想』のほか、有効なロスの定理、有効なモーデル予想、ヴォイタ予想などを証明したとXに投稿した。公開されたのは、主張する命題をLeanで書いた41個のファイルだけで、証明はどれも省かれており、論文も出ていない。MITのサザーランド氏は『証明が出るまでは、すべて未検証の主張として扱うべき』と述べている。ABC予想をめぐっては、京大の望月新一氏が2012年に独自の理論で証明したとする論文を出しているが、正しさについての議論が続いている。",
+   "entities": [
+    "Anthropic",
+    "Claude",
+    "Levent Alpöge",
+    "abc conjecture",
+    "Lean",
+    "Shinichi Mochizuki",
+    "Andrew Sutherland"
+   ],
+   "themes": [
+    "AI-math",
+    "research",
+    "Anthropic"
+   ],
+   "source": {
+    "label": "NHKニュースの記事",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88753"
+   },
+   "ai": true,
+   "slot": "extra",
+   "addenda": [
+    {
+     "date": "2026-12-11",
+     "title": "検証の状況（12月11日時点）",
+     "body": "数学ビジュアライズの解説（12月11日更新）によると、公開されているのはLeanで書かれた41個の命題だけで、証明は省かれており、12月11日の時点でほかの人による確認はありません。Leanの各ファイルは証明がないことを示す『sorry』で終わっていると、ほかの解説も伝えています。",
+     "sources": [
+      {
+       "label": "CNET Japanの記事",
+       "url": "https://japan.cnet.com/article/35255996/"
+      },
+      {
+       "label": "読売新聞の記事",
+       "url": "https://www.yomiuri.co.jp/science/20261208-GYT1T00316/"
+      },
+      {
+       "label": "数学ビジュアライズの解説",
+       "url": "https://mathvis.net/posts/alpoge-abc-claim"
+      }
+     ]
+    }
+   ],
+   "theme": "model"
   },
   {
    "id": "2026-12-10-1",
@@ -38786,6 +38877,46 @@
    "confidence": 0.6,
    "auto": false,
    "note": "手動: 2026-12-12 相関図追加依頼。AIとLeanによる数学研究の続き"
+  },
+  {
+   "id": "link-3999",
+   "from": "2026-11-26-5",
+   "to": "2026-12-08-8",
+   "type": "same_arc",
+   "label": "OpenAIの行列計算の主張 → 4次元ポアンカレ予想の反例（OpenAIのAI数学が続く）",
+   "confidence": 0.7,
+   "auto": false,
+   "note": "手動: 2026-12-12 相関図追加依頼。OpenAIによるAI数学の成果の続き"
+  },
+  {
+   "id": "link-4000",
+   "from": "2026-11-22-1",
+   "to": "2026-12-08-8",
+   "type": "same_arc",
+   "label": "リーマン予想のAI証明 → 4次元ポアンカレ予想の反例（AIが数学の難問に挑む流れ）",
+   "confidence": 0.65,
+   "auto": false,
+   "note": "手動: 2026-12-12 相関図追加依頼。AIによる数学の難問への挑戦の流れ"
+  },
+  {
+   "id": "link-4001",
+   "from": "2026-11-22-1",
+   "to": "2026-12-09-7",
+   "type": "same_arc",
+   "label": "リーマン予想のAI証明 → ABC予想の証明主張（同じ数学者の次の挑戦）",
+   "confidence": 0.85,
+   "auto": false,
+   "note": "手動: 2026-12-12 相関図追加依頼。同じAnthropicの数学者アルペゲ氏による続き"
+  },
+  {
+   "id": "link-4002",
+   "from": "2026-12-08-8",
+   "to": "2026-12-09-7",
+   "type": "same_arc",
+   "label": "4次元ポアンカレ予想の反例 → ABC予想の証明主張（AIの数学成果が相次ぐ）",
+   "confidence": 0.6,
+   "auto": false,
+   "note": "手動: 2026-12-12 相関図追加依頼。AIによる数学の難問の成果が続いた"
   }
  ]
 }
