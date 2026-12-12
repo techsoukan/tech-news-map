@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-12T07:54:21+09:00",
+ "generatedAt": "2026-12-12T09:00:46+09:00",
  "lastUpdated": "2026-12-12",
  "counts": {
   "items": 473,
-  "links": 2745
+  "links": 2747
  },
  "themes": [
   {
@@ -8525,6 +8525,27 @@
     "url": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai"
    },
    "ai": true,
+   "addenda": [
+    {
+     "date": "2026-12-04",
+     "title": "追加情報：クレイ数学研究所は賞金の判断を急がない姿勢",
+     "body": "11月21日、Lean FROとMathlib Initiativeなど第三者の数学者グループが、公開された約1,700万行のLeanコードを独立にコンパイル・検証し、「命題も証明も正しい」とする共同声明を出しました。\n12月4日、ミレニアム懸賞問題（賞金100万ドル）を管轄するクレイ数学研究所は、この証明を「歴史的な瞬間」と評価しました。一方で、コンピューターによる検証だけでは足りないとし、人間が証明の中身を厳密に理解し、広く受け入れられるようになるまで、賞金についての判断は急がないという姿勢を示しています。",
+     "sources": [
+      {
+       "label": "読売新聞",
+       "url": "https://www.yomiuri.co.jp/science/20261123-GYT1T00039/"
+      },
+      {
+       "label": "日経サイエンス",
+       "url": "https://nk-science.nikkei.com/atcl/nsc/00058/112200039/"
+      },
+      {
+       "label": "クレイ数学研究所",
+       "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+      }
+     ]
+    }
+   ],
    "theme": "model"
   },
   {
@@ -38745,6 +38766,26 @@
    "confidence": 0.29,
    "auto": true,
    "note": ""
+  },
+  {
+   "id": "link-3997",
+   "from": "2026-10-07-2",
+   "to": "2026-11-22-1",
+   "type": "same_arc",
+   "label": "OpenAIの数学成果 → リーマン予想のAI証明（AIが難問に挑む流れ）",
+   "confidence": 0.7,
+   "auto": false,
+   "note": "手動: 2026-12-12 相関図追加依頼。AIによる数学研究の同じ流れ"
+  },
+  {
+   "id": "link-3998",
+   "from": "2026-11-22-1",
+   "to": "2026-11-26-5",
+   "type": "same_arc",
+   "label": "リーマン予想のAI証明 → 行列計算の主張（Leanで確かめる成果が続く）",
+   "confidence": 0.6,
+   "auto": false,
+   "note": "手動: 2026-12-12 相関図追加依頼。AIとLeanによる数学研究の続き"
   }
  ]
 }
